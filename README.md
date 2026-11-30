@@ -6,7 +6,7 @@ interaction choices, and trackers for each adventure.
 
 ## Next time: "do the next chapters"
 
-1. Check **Parts done** (bottom of this file) and take the next parts in book order: Ch10 (p. 44), Ch11 (48), Ch12 (52), Ch13 (56), Interlude 03 (60), Ch14 (62),
+1. Check **Parts done** (bottom of this file) and take the next parts in book order: Interlude 03 (60), Ch14 (62),
    Ch15 (66), Ch16 (70), Ch17 (74), Ch18 (80).
 2. You need the three PDFs (not in the repo) in `~/Downloads`, and you need to run `tools/setup_tts.sh` once per machine.
 3. Follow **Adding a new part** below, once per part. Doing one part per helper agent in parallel works well.
@@ -170,6 +170,14 @@ To audition voices, run `tools/voice_samples_kokoro.py voice-samples` and open `
 | `volin` (archer)            | `am_fenrir`  | –                  |
 | `lochtiss` (High Priest)    | `bm_daniel`  | `speed 0.9`        |
 | `folkhero` (Ch09, with dogs)| `am_michael` | –                  |
+| `klee` (Counselor Klee)     | `bm_fable`   | `speed 0.95`, no ghost fx (he "doesn't seem like a ghost") |
+| `undeadking` (Yithzak)      | `am_eric`    | `speed 0.85, fx "ghost"` |
+| `dearest` (Your Dearest One)| `af_nicole`  | `speed 0.95`       |
+| `apparition` (mist voices)  | `am_echo`    | `speed 0.9, fx "ghost"` |
+
+Reserved for recurring characters, so don't reuse them for one-off characters: bm_george, bm_lewis, af_heart, am_onyx,
+am_fenrir, am_puck, bm_daniel, bm_fable, am_eric, af_nicole. One-off characters in different parts may share a voice.
+Use `pitch` (e.g. 0.85) to vary a voice.
 
 ### Older Piper presets (Ch06, Int01, Ch07)
 
@@ -203,3 +211,11 @@ Recurring characters so far: `narrator`, `tharmagar`, `rules`, `simon` (Simon Kl
 | ch08   | Chapter 08 – The Dwarven King's Manor        | 36–39 |
 | ch09   | Chapter 09 – The Battle for Hezechia         | 40–42 |
 | int02  | Interlude 02 – A Late Arrival                | 43    |
+| ch10   | Chapter 10 – The Journey To Nowhere          | 44–47 |
+| ch11   | Chapter 11 – The Haunting                    | 48–51 |
+| ch12   | Chapter 12 – The Closure                     | 52–55 |
+| ch13   | Chapter 13 – The Ugly Truth (optional branch from Ch12) | 56–59 |
+
+Not yet on the site: Book of Interactions **page 25** (Paschal, #126–#130) and **page 31** (box, scroll, sword,
+bones, #159–#164). Both are Spiritual Realm encounters (Ch10–Ch13) whose trigger isn't printed in the Adventure Book;
+they are probably placed by Scenario/Event cards.
